@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: #e9e2d0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* 전체 종이 컨테이너 */
+  form {
+    width: 420px;
+    background: #fff8e7;
+    padding: 30px;
+    border: 1px solid #cbbd9a;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    position: relative;
+  }
+  
+  /* 살짝 오래된 종이 느낌 */
+  form::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      rgba(0,0,0,0.02),
+      rgba(0,0,0,0.02) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+    pointer-events: none;
+  }
+  
+  /* 제목 */
+  h2 {
+    text-align: center;
+    letter-spacing: 3px;
+    font-weight: normal;
+    margin-bottom: 20px;
+  }
+  
+  /* 입력 블록 */
+  div {
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+  
+  /* input 공통 */
+  input[type="text"],
+  input[type="password"],
+  input[type="email"] {
+    width: 100%;
+    padding: 7px;
+    margin-top: 5px;
+    border: 1px solid #b9aa86;
+    background: #fffdf6;
+    font-family: inherit;
+  }
+  
+  /* 전화번호 줄 */
+  input[size] {
+    width: auto;
+  }
+  
+  /* 라디오 / 체크박스 */
+  input[type="radio"],
+  input[type="checkbox"] {
+    margin-right: 5px;
+  }
+  
+  /* 약관 영역 */
+  hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #cbbd9a;
+  }
+  
+  /* 버튼 */
+  button {
+    width: 100%;
+    padding: 10px;
+    background: #3a2f1f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 2px;
+    font-family: inherit;
+    transition: 0.2s;
+  }
+  
+  button:hover {
+    background: #5a442c;
+  }
